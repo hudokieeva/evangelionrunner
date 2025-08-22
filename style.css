@@ -1,0 +1,24 @@
+/* Minimal, clean styles suitable for GitHub Pages */
+:root { --bg:#0b0b0b; --fg:#efefef; --muted:#9aa0a6; --accent:#7f9cff; --panel:#161616; }
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,Segoe UI,Roboto,Arial}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.topbar h1{font-size:20px;margin:0}
+.controls-hint{display:flex;gap:10px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.game-holder{position:relative;background:linear-gradient(#0b0b0b,#0e0e0e);border:1px solid #222;border-radius:16px;padding:12px}
+canvas#game{width:100%;height:auto;display:block;background:#0c0c0c;border-radius:12px}
+.panel{display:flex;flex-direction:column;gap:10px;margin-top:10px;background:var(--panel);border:1px solid #242424;padding:10px;border-radius:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button,select{background:#1f1f1f;color:var(--fg);border:1px solid #2a2a2a;border-radius:10px;padding:8px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#3a3a3a}
+.toggle{display:flex;align-items:center;gap:8px;color:var(--muted)}
+
+footer{margin-top:12px;color:var(--muted)}
+
+.mobile-controls{position:absolute;inset:auto 12px 12px 12px;display:flex;gap:12px;justify-content:center;opacity:.9}
+.mobile-controls button{flex:1;}
+
+@media (hover:hover) and (pointer:fine){
+  .mobile-controls{display:none}
+}

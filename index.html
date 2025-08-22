@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evangelion Runner (Dino-style)</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="A Chrome Dino-style runner with Evangelion units. Drop in your sprites and go." />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <h1>Evangelion Runner</h1>
+      <div class="controls-hint">
+        <span>Jump: Space / ↑</span>
+        <span>Duck: ↓</span>
+        <span>Pause: P</span>
+        <span>Restart: R</span>
+        <span>Switch EVA: 1 / 2 / 3</span>
+      </div>
+    </header>
+
+    <main class="game-holder">
+      <canvas id="game" width="900" height="300" aria-label="Game canvas"></canvas>
+      <div class="mobile-controls" id="mobileControls">
+        <button id="btnJump" aria-label="Jump">Jump</button>
+        <button id="btnDuck" aria-label="Duck">Duck</button>
+        <button id="btnPause" aria-label="Pause">Pause</button>
+      </div>
+      <div class="panel" id="panel">
+        <div class="row">
+          <label for="evaSelect">EVA Unit:</label>
+          <select id="evaSelect">
+            <option value="eva01" selected>EVA-01 (Shinji)</option>
+            <option value="eva00">EVA-00 (Rei)</option>
+            <option value="eva02">EVA-02 (Asuka)</option>
+          </select>
+          <label class="toggle">
+            <input type="checkbox" id="toggleDayNight" />
+            <span>Day/Night Cycle</span>
+          </label>
+        </div>
+        <div class="row">
+          <button id="btnStart">Start</button>
+          <button id="btnRestart">Restart</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <small>
+        No copyrighted assets included. Add your own Evangelion sprites and sounds under <code>/assets</code>.
+        This is a fan-made homage to the Chrome Dino runner.
+      </small>
+    </footer>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
